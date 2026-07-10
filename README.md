@@ -48,6 +48,6 @@ Across these scripts, I focus on:
 
 ### 📅 Week 3, Assignment 2: PySpark Deep Dive
 
-| Question | Business Objective | Technical Documentation | Python Script |
-| :---: | :--- | :---: | :---: |
-| **All Tasks** | PySpark Data Processing | [📄 View Architecture](./writeup.md) | [💻 View Script](./StayNest_S06_assignment_notebook.py) |
+| Question | Business Objective | Technical Documentation | Python Script | Jupyter Notebook (with Outputs) |
+| :---: | :--- | :---: | :---: | :---: |
+| **All Tasks** | PySpark Data Processing | [📄 View Architecture](./writeup.md) | [💻 View Script](./StayNest_S06_assignment_notebook.py) | [📓 View Notebook](./StayNest_S06_assignment_notebook.ipynb) |
